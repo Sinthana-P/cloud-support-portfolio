@@ -41,8 +41,10 @@ There were also some "Destination unreachable (Port unreachable)" rows in the ca
 I also spotted the gateway asking my PC the same kind of ARP question in a couple of later rows. ARP goes both ways.
 
 ## Screenshots
-![Wireshark capture of ARP and ICMP](wireshark-arp-icmp.png)
 ![ipconfig output](ipconfig.png)
+![ping output](ping.png)
+![Wireshark capture of ARP and ICMP](wireshark-arp-icmp.png)
+
 
 ## What I took away from this
 - ARP asks "who has this IP?" and learns the matching MAC address.
