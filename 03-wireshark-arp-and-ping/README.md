@@ -29,8 +29,8 @@ ping -n 4 192.168.1.1
 
 This time Wireshark showed what I was looking for:
 
-- **ARP request (row 144):** "Who has 192.168.1.1? Tell 192.168.1.2". My PC was shouting to everyone on the local network, asking who owns the gateway's IP.
-- **ARP reply (row 145):** "192.168.1.1 is at" followed by the gateway's MAC address. The gateway answered with its hardware address.
+- **ARP request :** "Who has 192.168.1.1? Tell 192.168.1.2". My PC was shouting to everyone on the local network, asking who owns the gateway's IP.
+- **ARP reply :** "192.168.1.1 is at" followed by the gateway's MAC address. The gateway answered with its hardware address.
 - **ICMP rows:** the ping requests and replies that came right after. The pings worked.
 
 ARP came first because my PC knew the gateway's IP but not its MAC. A Wi-Fi or Ethernet frame needs a MAC address to be delivered, so the PC has to turn the IP into a MAC (ARP) before it can send the ping.
