@@ -107,6 +107,7 @@ I left `ufw` switched on, because a default-deny firewall is a good setting to k
 
 ## Screenshots
 ![ufw status verbose](ufw-status-verbose.png)
+![ufw status verbose](ufw-status-verbose1.png)
 ![Test-NetConnection with 8080 blocked](test-8080-blocked.png)
 ![Test-NetConnection with 8080 allowed](test-8080-allowed.png)
 
